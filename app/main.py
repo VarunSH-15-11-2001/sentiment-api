@@ -15,6 +15,10 @@ app.add_middleware(
     allow_methods=["*"], allow_headers=["*"],
 )
 
+@app.get("/")
+def root():
+    return {"status": "ok", "available endpoints": "/healthz, /analyze, /batch"}
+
 @app.get("/healthz")
 def healthz():
     return {"status": "ok", "model": MODEL_NAME}
