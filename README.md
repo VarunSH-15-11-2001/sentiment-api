@@ -1,0 +1,1 @@
+This backend is a FastAPI service that provides sentiment analysis using a Hugging Face model. It exposes REST endpoints for single or batch text classification into Positive, Neutral, or Negative sentiment, and returns confidence scores alongside predictions.
