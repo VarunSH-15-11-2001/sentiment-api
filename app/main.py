@@ -17,9 +17,9 @@ app.add_middleware(
 
 @app.get("/")
 def root():
-    return {"status": "ok", "available endpoints": "/healthz, /analyze, /batch"}
+    return {"status": "ok", "available endpoints": "/check_health, /analyze, /batch"}
 
-@app.get("/healthz")
+@app.get("/check_health")
 def healthz():
     return {"status": "ok", "model": MODEL_NAME}
 
